@@ -1,0 +1,32 @@
+/* position the switch to the right of the centered #data area */
+#switch-container {
+  position: absolute;
+  left: calc(100% + 3rem);
+  top: 20rem;
+  display: inline-block;
+  z-index: 3;
+}
+
+#switch {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.units-button {
+  border: none;
+  padding: 1.5em 0.5em;
+  text-align: center;
+  transition: background-color 0.2s;
+  background-color: rgb(27, 27, 27);
+}
+
+.units-button:hover {
+  background-color: rgb(70, 70, 70);
+}
+
+.units-button + .units-button {
+  border-top: 2px solid black;
+}

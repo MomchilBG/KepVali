@@ -1,0 +1,34 @@
+#reading {
+  width: 100%;
+  color: rgb(255, 255, 255);
+}
+
+.loc-and-desc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#location {
+  font-size: 3em;
+  text-transform: capitalize;
+}
+
+#description {
+  font-size: 1.5em;
+  text-transform: capitalize;
+}
+
+#temperature {
+  display: flex;
+  align-items: start;
+  font-size: 6em;
+}
+
+.time {
+  font-size: 1.5em;
+}
+
+p {
+  font-size: 3em;
+}
